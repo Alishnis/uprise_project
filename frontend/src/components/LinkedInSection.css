@@ -1,0 +1,89 @@
+.linkedin-section h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.profiles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.linkedin-profile {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  border-left: 4px solid #0077b5;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.linkedin-profile:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.profile-header {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.profile-avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.profile-name h4 {
+  color: #333;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.profile-name .headline {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.view-profile-btn {
+  display: inline-block;
+  color: #0077b5;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.view-profile-btn:hover {
+  color: #005885;
+  text-decoration: underline;
+}
+
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #888;
+}
+
+.no-data .note {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #aaa;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .profiles-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
